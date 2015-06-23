@@ -1,4 +1,7 @@
+![Beer Club Logo](https://github.com/wmichaelshirk/beerClub/blob/master/public/JGBC_logo_official.svg)
 Welcome to the beerClub wiki!
+
+***
 
 -Things to Add-
 
