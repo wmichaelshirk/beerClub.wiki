@@ -1,4 +1,4 @@
-![Beer Club Logo](https://github.com/wmichaelshirk/beerClub/blob/master/public/JGBC_logo_official.svg)
+![Beer Club Logo]()
 Welcome to the beerClub wiki!
 
 ***
