@@ -1,6 +1,5 @@
-![Beer Club Logo]()
-Welcome to the beerClub wiki!
-
+![Beer Club Logo](https://github.com/wmichaelshirk/beerClub/blob/master/public/JGBC_Logo_image.png)!
+# Welcome to the Beer Club App wiki!
 ***
 
 -Things to Add-
