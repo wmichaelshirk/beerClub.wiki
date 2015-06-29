@@ -9,7 +9,7 @@
 
 
 3. Set up how long a beer is able to be voted on, perhaps have a time limit for when its available to be rated?
-4.  Break out the cSS into 5 less files (for smaccs), and then add that to the npm run build process to compile.
+4.  Break out the CSS into 5 less files (for smaccs), and then add that to the npm run build process to compile.
 5. Add to types:
  1.  / Hefeweisen
  2. Wild Ale
@@ -19,3 +19,9 @@
  6. Fruit Beer / Shandy/ Hard Cider
  7. Spiced Ale (ex: Soda Beer)
  8. Maple Ale
+
+--Recommended Changes from Friday--
+
+ 1.JG Beers vs Beers you have alone
+ 2.Get rid of / Dont allow duplicates
+ 3.Comment about the beer
