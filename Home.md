@@ -25,3 +25,8 @@
  1.JG Beers vs Beers you have alone
  2.Get rid of / Dont allow duplicates
  3.Comment about the beer
+
+-- reconnect after sleep. Check this:
+http://stackoverflow.com/questions/11667516/how-to-reconnect-socket-io-client-on-activity-after-auto-reconnect-times-out
+
+Migrate DB to SQL! Perhaps even SQLite?
