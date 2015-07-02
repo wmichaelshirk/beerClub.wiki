@@ -21,12 +21,15 @@
  2.Get rid of / Dont allow duplicates
  3.Comment about the beer
 
--- reconnect after sleep. Check this:
-http://stackoverflow.com/questions/11667516/how-to-reconnect-socket-io-client-on-activity-after-auto-reconnect-times-out
+-- reconnect after sleep? Check this:
+http://socket.io/docs/client-api/
 
 Migrate DB to SQL! Perhaps even SQLite?
 
+Still need form validation.
 
 ## Done:
 1. Implement feature where you can see what everyone rated the beer, perhaps a "hanging" style graph.
 2. Have the ratings be display as the average overall rating of that beer. Update it every time someone new adds a rating. (These two features due Friday!)
+3. Feedback and clear form when adding.
+4. Show old beers.
